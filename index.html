@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Galería - Aket</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    color:#ecdcc3;
+    background-image: url("fondo.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.contenedor{
+    width:70%;
+    max-width:1000px;
+    margin:0 auto;
+    padding-top:100px;
+    padding-bottom:150px; /* espacio final más amplio */
+}
+
+.titulo-galeria{
+    display:block;
+    margin:0 auto 70px auto; /* más separación abajo */
+    width:500px; /* un poco más grande */
+}
+
+.texto-principal{
+    width:75%;
+    margin:0 auto 70px auto;
+    text-align:justify;
+    line-height:1.45;
+    font-size:16px;
+}
+
+.texto-central{
+    width:65%;
+    margin:30px auto 110px auto;
+    text-align:center;
+    font-style:italic;
+    line-height:1.4;
+}
+
+.seccion{
+    margin-top:100px;
+}
+
+.seccion h2{
+    font-weight:normal;
+    margin-bottom:40px;
+    text-align:center; /* títulos centrados */
+}
+
+.grid-3, .grid-4{
+    display:grid;
+    gap:20px;
+}
+
+.grid-3{
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.grid-4{
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.grid-3 img, .grid-4 img{
+    width:100%;
+    transition: transform 0.4s ease;
+}
+
+.grid-3 img:hover, .grid-4 img:hover{
+    transform:scale(1.05);
+}
+
+.descripcion{
+    width:75%;
+    margin:30px auto 0 auto;
+    text-align:justify;
+    line-height:1.45;
+}
+
+.video{
+    margin-top:40px;
+    position:relative;
+    padding-bottom:56.25%;
+    height:0;
+    overflow:hidden;
+}
+
+.video iframe{
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    border:none;
+}
+
+@media (max-width:900px){
+    .grid-4{
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width:600px){
+    .grid-3, .grid-4{
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="contenedor">
+
+<img src="galeria.png" class="titulo-galeria">
+
+<p class="texto-principal">
+El diseño de Aket se inspira en Amonet, la diosa egipcia “La Oculta”, asociada a la serpiente y a la protección primordial. En esta versión moderna, Aket evoca lo invisible, lo vigilante y lo ancestral, junto con conceptos actuales.
+<br><br>
+La serpiente simboliza vigilancia, peligro y renovación. El báculo con un triángulo dorado y un ojo central alude al “Ojo que Todo lo Ve”, una alusión directa al constante escrutinio y control de las sociedades modernas.
+<br><br>
+Su nombre proviene de Akhet (el lugar donde el sol nace y muere), simbolizando la delgada línea entre luz y oscuridad, libertad y opresión.
+<br><br>
+La historia de Aket refleja preocupaciones actuales como la vigilancia masiva, la pérdida de privacidad y el autoritarismo disfrazado de protección. Incorpora referencias de literaturas distópicas clásicas como 1984 de George Orwell y ¡No tengo boca y debo gritar! de Harlan Ellison.
+</p>
+
+<p class="texto-central">
+Aket encarna esa dualidad, es guardiana y prisionera, observadora y observada, una figura que está en el límite entre poder divino y pesadilla totalitaria.
+</p>
+
+<div class="seccion">
+<h2>Primeros bocetos</h2>
+
+<div class="grid-3">
+<img src="boceto 1.jpg">
+<img src="boceto 2.jpg">
+<img src="boceto 3.jpg">
+</div>
+
+<p class="descripcion">
+Se realizaron diversos bocetos explorando distintos estilos y enfoques visuales, a partir de los cuales comenzó a definirse la identidad de Aket. En esta etapa inicial se probaron siluetas, proporciones y símbolos para conceptualizar su carácter y su carga simbólica.
+</p>
+</div>
+
+<div class="seccion">
+<h2>Vistas</h2>
+
+<div class="grid-4">
+<img src="frontal.jpg">
+<img src="lado 1.jpg">
+<img src="posterior.jpg">
+<img src="lado 2.jpg">
+</div>
+
+<p class="descripcion">
+Una vez definido el diseño final, se desarrollaron cuatro vistas técnicas (frontal, posterior, lateral derecha y lateral izquierda) para asegurar coherencia volumétrica y proporciones precisas, y así proceder a la construcción del modelo 3D.
+</p>
+</div>
+
+<div class="seccion">
+<h2>3D</h2>
+
+<div class="video">
+<div class="sketchfab-embed-wrapper">
+<iframe title="Aket"
+frameborder="0"
+allowfullscreen
+mozallowfullscreen="true"
+webkitallowfullscreen="true"
+allow="autoplay; fullscreen; xr-spatial-tracking"
+xr-spatial-tracking
+execution-while-out-of-viewport
+execution-while-not-rendered
+web-share
+src="https://sketchfab.com/models/b6f15d687fdd485cb77c472fb69c6324/embed">
+</iframe>
+</div>
+</div>
+
+<p class="descripcion">
+Con las cuatro vistas definidas, se procedió a construir el modelo 3D, tomando como base las proporciones y detalles establecidos en cada ángulo para garantizar coherencia formal y volumétrica.
+</p>
+</div>
+
+<div class="seccion">
+<h2>Resultado final</h2>
+
+<div class="grid-4">
+<img src="1.jpg">
+<img src="2.jpg">
+<img src="3.jpg">
+<img src="4.jpg">
+</div>
+
+<p class="descripcion">
+Una vez finalizado el modelo 3D, se imprimió en resina para obtener la pieza física y posteriormente se realizó el proceso de pintura, aplicando acabados y detalles que reforzaron su carácter visual.
+</p>
+</div>
+
+<div class="seccion">
+<h2>Empaque</h2>
+
+<div class="grid-4">
+<img src="empaque 1.jpg">
+<img src="empaque 2.jpg">
+<img src="empaque 3.jpg">
+<img src="empaque 4.jpg">
+</div>
+
+<p class="descripcion">
+Se diseñó un empaque para el art toy que, además de proteger la pieza, funciona como escenario, integrando elementos gráficos y espaciales que amplían la narrativa visual del personaje.
+</p>
+</div>
+
+<div class="seccion">
+<h2>Video</h2>
+
+<div class="video">
+<iframe src="TU_VIDEO_AQUI"></iframe>
+</div>
+
+<p class="descripcion" style="margin-bottom:120px;">
+Se realizó un video promocional centrado en el concepto y la atmósfera del proyecto, con el objetivo de generar expectativa y reforzar su narrativa simbólica.
+</p>
+</div>
+
+</div>
+
+</body>
+</html>
